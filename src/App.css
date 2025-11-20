@@ -1,0 +1,14 @@
+body {
+  background-color: black;
+  margin: 0;
+  padding: 0;
+  width: "100dvh";
+  height: "100dvh";
+}
+
+.master-container {
+  height: 100%;
+  width: 100%;
+  overflow-y: hidden;
+  overflow-x: hidden;
+}

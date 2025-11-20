@@ -1,0 +1,78 @@
+.header-container {
+  background-color: rgb(19, 19, 19);
+  display: flex;
+  flex-direction: row;
+  padding: 12px;
+  border: 1px solid rgb(70, 70, 70);
+  margin: 2px;
+  box-shadow: 0 2px 8px rgb(62, 62, 62);
+  width: 98.5%;
+  height: fit-content;
+  justify-content: space-between;
+}
+
+.heading-text {
+  font-size: 1.8rem;
+  color: #76b900;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  font-weight: bolder;
+  transition: color 0.4s, transform 0.4s;
+}
+
+.heading-text:hover {
+  cursor: pointer;
+  color: rgb(255, 255, 255);
+  transform: translateY(-2px);
+}
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin-right: 12px;
+}
+
+.search-field-style {
+  font-size: 1rem;
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: #76b900;
+  background: black;
+  border: 1px solid #505050;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  flex: 1;
+  transition: 0.4s all;
+}
+
+.search-field-style:focus {
+  outline: none;
+  border: 1px solid #76b900;
+}
+
+.search-field-style:hover {
+  border-radius: 10px;
+}
+
+.search-button-style {
+  padding: 9.5px 20px;
+  border-radius: 6px;
+  border: 1px solid #4f4f4f;
+  color: white;
+  background-color: #76b900;
+  outline: none;
+  font-weight: bolder;
+  transition: 0.4s all;
+  cursor: pointer;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+
+.search-button-style:hover {
+  background-color: #000000;
+  color: #76b900;
+  border: 1px solid #76b900;
+  border-radius: 10px;
+}

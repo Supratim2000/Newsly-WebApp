@@ -1,0 +1,118 @@
+.card-conainer {
+  display: flex;
+  flex-direction: column;
+  height: 450px;
+  width: 350px;
+  background-color: rgb(29, 29, 29);
+  margin: 12px;
+  border: 1px solid #5a5a5a;
+  border-radius: 2%;
+  overflow: hidden;
+}
+
+.card-image-container {
+  flex-grow: 0.7;
+  background-color: rgb(0, 0, 0);
+  transition: 0.4s all;
+}
+
+.card-image-container:hover {
+  flex-grow: 1;
+}
+
+.card-content-container {
+  flex-grow: 0.3;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-content-heading {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-weight: bold;
+  font-size: 1.4rem;
+  color: #76b900;
+  margin: 2%;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.6s all;
+}
+
+.card-content-heading:hover {
+  color: #a9ff13;
+}
+
+.card-content-description {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 1.1rem;
+  margin: 2%;
+  color: #a1a1a1;
+}
+
+.card-footer {
+  display: flex;
+  flex-direction: row;
+  flex-grow: 1;
+}
+
+.card-author {
+  flex-grow: 0.5;
+  display: flex;
+  padding: 2%;
+  justify-content: left;
+  align-items: center;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: #a5a5a5;
+  
+}
+
+.card-article-button {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.article-button-style {
+  padding: 9.5px 20px;
+  border-radius: 6px;
+  border: 1px solid #4f4f4f;
+  color: white;
+  background-color: #76b900;
+  outline: none;
+  font-weight: bolder;
+  transition: 0.4s all;
+  cursor: pointer;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+
+.article-button-style:hover {
+  background-color: #000000;
+  color: #76b900;
+  border: 1px solid #76b900;
+  border-radius: 10px;
+}
+
+.limit-lines-1 {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.limit-lines-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.limit-lines-7 {
+  display: -webkit-box;
+  -webkit-line-clamp: 7;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
